@@ -1,0 +1,44 @@
+[
+  {
+    "id": 3,
+    "name": "dsa",
+    "nickname": "das",
+    "age": 12,
+    "weight_class": "dsa",
+    "wins": 321,
+    "losses": 21,
+    "draws": 34,
+    "style": "dsa",
+    "organization": "dsa",
+    "image_url": "das",
+    "active": true
+  },
+  {
+    "id": 4,
+    "name": "dwa",
+    "nickname": "wda",
+    "age": 0,
+    "weight_class": "a",
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "style": "awd",
+    "organization": "awd",
+    "image_url": "dwa",
+    "active": false
+  },
+  {
+    "id": 5,
+    "name": "oui",
+    "nickname": "iy",
+    "age": 3,
+    "weight_class": "htf",
+    "wins": 24,
+    "losses": 24,
+    "draws": 42,
+    "style": "myuyhj",
+    "organization": "mtu",
+    "image_url": "https://pbs.twimg.com/media/GEf5vUzXgAAVZh6.jpg",
+    "active": true
+  }
+]
